@@ -1,9 +1,133 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>a-dev-page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ericotjo001 · Apps & software</title>
+<meta name="description" content="Independent developer building focused, privacy-friendly apps. Featured: AutoJam, turn any song into a rhythm game.">
+<meta property="og:title" content="ericotjo001 · Apps & software">
+<meta property="og:description" content="Independent developer building focused, privacy-friendly apps. Featured: AutoJam.">
+<meta property="og:image" content="https://ericotjo001.github.io/a-dev-page/assets/autojam-icon.png">
+<link rel="icon" href="assets/autojam-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div>Coming soon!</div>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#">ericotjo001</a>
+      <nav>
+        <a href="#projects">Projects</a>
+        <a href="#updates">Updates</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap">
+      <p class="eyebrow">Independent developer</p>
+      <h1>I build apps and software.</h1>
+      <p class="lead">Focused, privacy-friendly apps that do one thing well, from first idea to the App Store.</p>
+      <div class="cta">
+        <a class="btn primary" href="#projects">See my work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="projects" class="wrap">
+      <h2>Projects</h2>
+
+      <article class="project">
+        <div class="project-head">
+          <img class="app-icon" src="assets/autojam-icon.png" alt="AutoJam app icon" width="96" height="96">
+          <div>
+            <h3>AutoJam</h3>
+            <p class="meta">iOS app · 2026 · Available on the App Store</p>
+          </div>
+        </div>
+
+        <p class="pitch">Turn any song into a rhythm game.</p>
+        <p>
+          Made for people who make music. Keep an unreleased track on your iPhone and hand the phone over:
+          listeners jam along with a four-lane rhythm game built from the track itself, without you publishing it anywhere.
+          It's also a full offline player for your own video and music files.
+        </p>
+
+        <ul class="chips" aria-label="Highlights">
+          <li>On-device beat analysis</li>
+          <li>Taps &amp; holds, Easy to Hard</li>
+          <li>Song generator, no AI</li>
+          <li>Playlists &amp; background audio</li>
+          <li>No account, no data collected</li>
+        </ul>
+
+        <div class="shots" role="list" aria-label="AutoJam screenshots">
+          <img role="listitem" src="assets/autojam-1.jpg" alt="AutoJam rhythm game: notes falling in four lanes with a GREAT judgement" width="540" height="1170" loading="lazy">
+          <img role="listitem" src="assets/autojam-2.jpg" alt="AutoJam player with the START JAMMING! button" width="540" height="1170" loading="lazy">
+          <img role="listitem" src="assets/autojam-3.jpg" alt="AutoJam library with the Generate a Song button" width="540" height="1170" loading="lazy">
+        </div>
+
+        <div class="links">
+          <a id="appstore-link" class="btn primary" href="" hidden>View on the App Store</a>
+          <a class="btn" href="https://ericotjo001.github.io/jam-along-etv/">Support</a>
+          <a class="btn" href="https://ericotjo001.github.io/jam-along-etv/privacy.html">Privacy</a>
+        </div>
+
+        <details class="how">
+          <summary>How it's built</summary>
+          <p>
+            React Native with Expo and TypeScript. A small native Swift module (AVFoundation and Accelerate) analyses the music on the device;
+            the charts, game rules and song synthesiser are plain TypeScript with unit tests. No servers or third-party services.
+          </p>
+        </details>
+      </article>
+    </section>
+
+    <section class="wrap">
+      <h2>What I do</h2>
+      <div class="grid">
+        <div class="card"><h4>Mobile apps</h4><p>iOS apps with React Native and Expo, including native Swift modules where needed.</p></div>
+        <div class="card"><h4>Audio &amp; media</h4><p>Playback, background audio, signal processing and on-device analysis.</p></div>
+        <div class="card"><h4>Shipping</h4><p>From prototype to App Store release: builds, review and updates.</p></div>
+      </div>
+    </section>
+
+    <section id="updates" class="wrap">
+      <h2>Latest updates</h2>
+      <ol class="timeline">
+        <li>
+          <time datetime="2026-12">December 2026</time>
+          <h4>AutoJam 1.0.1</h4>
+          <p>New name: ETV Player is now <strong>AutoJam</strong>, with new App Store screenshots.</p>
+        </li>
+        <li>
+          <time datetime="2026-11">November 2026</time>
+          <h4>AutoJam 1.0: first release</h4>
+          <p>Folder-based player, playlists, a queue and background audio, the START JAMMING! rhythm game, and a song generator.</p>
+        </li>
+      </ol>
+    </section>
+
+    <section id="contact" class="wrap contact">
+      <h2>Contact</h2>
+      <p>Questions, feedback or a project in mind? I'd love to hear from you.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:ericotjoa@gmail.com">ericotjoa@gmail.com</a>
+        <a class="btn" href="https://github.com/ericotjo001">GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap foot">© 2026 ericotjo001</footer>
+
+  <script>
+    // Set this once AutoJam's App Store link is known; the button stays hidden until then.
+    const APP_STORE_URL = '';
+    if (APP_STORE_URL) {
+      const a = document.getElementById('appstore-link');
+      a.href = APP_STORE_URL;
+      a.hidden = false;
+    }
+  </script>
 </body>
 </html>
