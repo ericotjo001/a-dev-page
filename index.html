@@ -1,9 +1,74 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-  <title>a-dev-page</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ericotjo001</title>
+<meta name="description" content="I make small, calm apps. Currently: AutoJam, which turns any song into a rhythm game.">
+<meta property="og:title" content="ericotjo001">
+<meta property="og:description" content="I make small, calm apps. Currently: AutoJam.">
+<meta property="og:image" content="https://ericotjo001.github.io/a-dev-page/assets/autojam-icon.png">
+<link rel="icon" href="assets/autojam-icon.png">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div>Coming soon!</div>
+  <main>
+    <header>
+      <h1>Hi, I'm ericotjo001.</h1>
+      <p>I make small, calm apps that do one thing well, and I enjoy the whole journey from a rough idea to the App Store.</p>
+      <p>
+        I build with <a href="https://claude.com/claude-code">Claude Code</a>, my favourite coding assistant.
+        It helps me plan, write and test, so I can spend more time on the parts people actually feel.
+      </p>
+    </header>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="project">
+        <img class="icon" src="assets/autojam-icon.png" alt="" width="56" height="56">
+        <div>
+          <h3>AutoJam <span class="muted">· iOS</span></h3>
+          <p>Turns any song into a rhythm game. Made for music makers who want to share an unreleased track: hand over your phone and let people jam along, without publishing it anywhere. It's also a simple offline player for your own files.</p>
+          <p class="links">
+            <a id="appstore-link" href="" hidden>App Store</a>
+            <a href="https://ericotjo001.github.io/jam-along-etv/">Support</a>
+            <a href="https://ericotjo001.github.io/jam-along-etv/privacy.html">Privacy</a>
+          </p>
+        </div>
+      </div>
+      <div class="shots">
+        <img src="assets/autojam-1.jpg" alt="The rhythm game" width="540" height="1170" loading="lazy">
+        <img src="assets/autojam-2.jpg" alt="The player with START JAMMING!" width="540" height="1170" loading="lazy">
+        <img src="assets/autojam-3.jpg" alt="The library with Generate a Song" width="540" height="1170" loading="lazy">
+      </div>
+    </section>
+
+    <section id="updates">
+      <h2>Updates</h2>
+      <ul class="updates">
+        <li><span class="date">Dec 2026</span> AutoJam 1.0.1: ETV Player is now called AutoJam.</li>
+        <li><span class="date">Nov 2026</span> AutoJam 1.0: first release on the App Store.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Say hello</h2>
+      <p>Questions, feedback, or just want to chat about an idea? I'd be glad to hear from you.</p>
+      <p class="links">
+        <a href="mailto:ericotjoa@gmail.com">ericotjoa@gmail.com</a>
+        <a href="https://github.com/ericotjo001">GitHub</a>
+      </p>
+    </section>
+  </main>
+
+  <script>
+    // Set this once AutoJam's App Store link is known; the link stays hidden until then.
+    const APP_STORE_URL = '';
+    if (APP_STORE_URL) {
+      const a = document.getElementById('appstore-link');
+      a.href = APP_STORE_URL;
+      a.hidden = false;
+    }
+  </script>
 </body>
 </html>
